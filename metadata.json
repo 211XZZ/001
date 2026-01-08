@@ -1,0 +1,7 @@
+{
+  "name": "Cosmic Oracle: Andromeda Convergence",
+  "description": "A standalone 3D galaxy simulation featuring a built-in Stellar Intelligence Engine for mystical guidance, fully accessible offline and in all regions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
